@@ -172,6 +172,38 @@ Topics include:
 
 Develop an understanding of password-related vulnerabilities and identify the security practices required to improve authentication resilience.
 
+### 7. Virtual Machine Installation
+
+This laboratory focuses on the installation, configuration, and management of virtual machines to establish isolated environments for cybersecurity experimentation and security testing.
+
+Virtualisation is a fundamental component of cybersecurity training, as it allows multiple operating systems to run independently on the same physical machine. This makes it possible to simulate different network configurations, test security-related tools, and perform controlled experiments without directly affecting the host operating system.
+
+The laboratory provides a practical guide to setting up the virtualisation environment, from installing the required software to configuring and preparing virtual machines for subsequent cybersecurity activities.
+
+**Topics covered:**
+
+- Understanding virtualisation technologies and their applications.
+- Installing and configuring the required virtualisation software.
+- Creating and managing virtual machines.
+- Allocating hardware resources, including CPU, RAM, and storage.
+- Installing guest operating systems.
+- Configuring virtual network interfaces.
+- Understanding NAT and bridged networking.
+- Establishing isolated environments for security testing.
+- Preparing virtual machines for subsequent cybersecurity laboratories.
+
+**Installation Documentation:**
+
+The complete installation and configuration procedure is documented in the following technical guide:
+
+📄 **[ErrighiLorenzo_VirtualMachineSetup.pdf](https://github.com/Errighuin/CyberLabs/blob/main/ErrighiLorenzo_VirtualMachineSetup.pdf)**
+
+The document provides step-by-step instructions for preparing the virtualisation environment and installing the required virtual machines. It should be used as the primary reference when setting up the laboratory infrastructure.
+
+**Learning objectives:**
+
+Acquire the practical knowledge required to deploy, configure, and maintain virtualised environments, understanding their importance in cybersecurity research, penetration testing, and controlled security experimentation.
+
 ## 🛠️ Technologies & Tools
 
 The laboratories involve different programming technologies, operating systems, networking concepts, and security-related utilities.
